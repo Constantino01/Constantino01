@@ -27,5 +27,5 @@ A complete e-commerce platform successfully delivered to handle shifting client 
 
 *   **Email:** [pedro.constantino.dev@gmail.com](mailto:pedro.constantino.dev@gmail.com)
 *   **LinkedIn:** [Pedro Constantino](https://www.linkedin.com/in/pedro-constantino01/)
-*   **Resume:** [View my CV](https://drive.google.com/file/d/1bKHElZh-V5jWyvjqfy2j9tJTUfS0AuLV/view)
+*   **Resume:** [View my CV](https://drive.google.com/file/d/135HI8zcd4AK0t-JC4tKuQ3sAuePvcebw/view?usp=sharing)
   
