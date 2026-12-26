@@ -25,7 +25,7 @@ A complete e-commerce platform successfully delivered to handle shifting client 
  
 ### 📫 Let's Connect
 
-*   **Email:** [al81563@alunos.utad.pt](mailto:pedro.constantino.dev@gmail.com)
-*   **LinkedIn:** [Pedro Constantino]([linkedin.com/in/pedro-constantino-71716a254](https://www.linkedin.com/in/pedro-constantino01/))
+*   **Email:** [pedro.constantino.dev@gmail.com](mailto:pedro.constantino.dev@gmail.com)
+*   **LinkedIn:** [Pedro Constantino](https://www.linkedin.com/in/pedro-constantino01/)
 *   **Resume:** [View my CV](https://drive.google.com/file/d/1bKHElZh-V5jWyvjqfy2j9tJTUfS0AuLV/view)
   
